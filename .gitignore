@@ -1,0 +1,10 @@
+__pycache__/
+*.pyc
+*.pyo
+
+# dataset (KHÔNG up ảnh lên git)
+dataset/
+CASIA2/
+# môi trường
+venv/
+.env
